@@ -171,11 +171,21 @@ The book is not a wellness book. It is not a takedown of Pollack. It is an hones
 Corrections A, B, C, and D completed 2026-08-01 (each independently
 re-verified against outside sources before being applied — see
 `beyond_ice_steam_corrections.txt` for verification notes and
-`chapters/ch01.md` / `chapters/ch07.md` for the actual edits). Only
-EDIT E remains open:
+`chapters/ch01.md` / `chapters/ch07.md` for the actual edits).
 
-**EDIT E — Chapter 8 — Reduce soda bubble references**
-Chapter 8 mentions soda bubbles in cavitation section. Now Chapter 9 covers this fully. Reduce/remove from Chapter 8 to avoid redundancy. Not yet actioned.
+**EDIT E — Chapter 8 — Reduce soda bubble references — completed 2026-09-06.**
+Chapter 8's cavitation-hypothesis section (the two paragraphs following "Here
+is why that hypothesis makes sense") was re-deriving the same surface-nucleation
+mechanism — surface defects/irregularities lowering the energy barrier for a
+bubble to form — that Chapter 9 delivers in full, sourced depth (Liger-Belair's
+research, the superhydrophobic/superhydrophilic cup study) as its own central
+payoff. Trimmed those two paragraphs to drop the generic nucleation-physics
+explanation, kept Chapter 8's own unique content (the tree-specific EZ/cavitation
+hypothesis and its hedging), and added a forward-reference to Chapter 9 for the
+mechanism itself. No factual claims changed — pure trim plus one added
+cross-reference. No corrections file entry needed (not a factual fix).
+
+All five outstanding corrections (A–E) are now closed.
 
 Note: the `.docx` files in `chapters/` are archival only — `chapter.html`
 fetches the `.md` files directly at runtime (same architecture as the
